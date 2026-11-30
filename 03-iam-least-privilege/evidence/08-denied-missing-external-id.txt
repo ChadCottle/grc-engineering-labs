@@ -1,0 +1,2 @@
+
+aws: [ERROR]: An error occurred (AccessDenied) when calling the AssumeRole operation: User: arn:aws:sts::111122223333:assumed-role/AWSReservedSSO_AdministratorAccess_882af4624eb2135d/chad-playground is not authorized to perform: sts:AssumeRole on resource: arn:aws:iam::111122223333:role/csl-auditor-readonly. Go to https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/authorization-details/92wo3u72bw3sjtjqn271zra96 for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: 92wo3u72bw3sjtjqn271zra96
