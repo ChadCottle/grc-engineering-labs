@@ -1,0 +1,5 @@
+{
+    "UserId": "AROAWKH6IFL2DVTPDRDF7:botocore-session-1796061190",
+    "Account": "111122223333",
+    "Arn": "arn:aws:sts::111122223333:assumed-role/csl-auditor-readonly/botocore-session-1796061190"
+}
