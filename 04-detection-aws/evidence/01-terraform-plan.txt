@@ -1,0 +1,67 @@
+data.aws_iam_policy_document.config_assume: Reading...
+data.aws_caller_identity.me: Reading...
+aws_sns_topic.security_alerts: Refreshing state... [id=arn:aws:sns:us-east-1:111122223333:csl-security-alerts]
+data.aws_iam_policy_document.trail_assume: Reading...
+aws_cloudwatch_log_group.trail: Refreshing state... [id=/csl/cloudtrail]
+data.aws_iam_policy_document.config_assume: Read complete after 1s [id=607352202]
+aws_iam_role.config: Refreshing state... [id=csl-config-recorder]
+data.aws_iam_policy_document.trail_assume: Read complete after 0s [id=1399789601]
+data.aws_caller_identity.me: Read complete after 0s [id=111122223333]
+aws_iam_role.trail_to_logs: Refreshing state... [id=csl-cloudtrail-to-cloudwatch]
+aws_s3_bucket.logs: Refreshing state... [id=csl-detection-logs-111122223333]
+aws_sns_topic_subscription.email: Refreshing state... [id=arn:aws:sns:us-east-1:111122223333:csl-security-alerts:516f1676-4168-4e1a-a12a-310f3f7d2c68]
+aws_config_configuration_recorder.main: Refreshing state... [id=csl-recorder]
+aws_iam_role_policy_attachment.config: Refreshing state... [id=csl-config-recorder-20261202232038695800000001]
+data.aws_iam_policy_document.trail_to_logs: Reading...
+aws_cloudwatch_log_metric_filter.detections["security-group-changes"]: Refreshing state... [id=csl-security-group-changes]
+aws_cloudwatch_log_metric_filter.detections["root-account-usage"]: Refreshing state... [id=csl-root-account-usage]
+data.aws_iam_policy_document.trail_to_logs: Read complete after 0s [id=828214931]
+aws_cloudwatch_log_metric_filter.detections["console-login-without-mfa"]: Refreshing state... [id=csl-console-login-without-mfa]
+aws_iam_role_policy.trail_to_logs: Refreshing state... [id=csl-cloudtrail-to-cloudwatch:write-to-log-group]
+aws_cloudwatch_metric_alarm.detections["security-group-changes"]: Refreshing state... [id=csl-security-group-changes]
+aws_cloudwatch_metric_alarm.detections["console-login-without-mfa"]: Refreshing state... [id=csl-console-login-without-mfa]
+aws_cloudwatch_metric_alarm.detections["root-account-usage"]: Refreshing state... [id=csl-root-account-usage]
+aws_s3_bucket_versioning.logs: Refreshing state... [id=csl-detection-logs-111122223333]
+aws_s3_bucket_public_access_block.logs: Refreshing state... [id=csl-detection-logs-111122223333]
+aws_s3_bucket_server_side_encryption_configuration.logs: Refreshing state... [id=csl-detection-logs-111122223333]
+data.aws_iam_policy_document.logs_bucket: Reading...
+data.aws_iam_policy_document.logs_bucket: Read complete after 0s [id=915169986]
+aws_s3_bucket_policy.logs: Refreshing state... [id=csl-detection-logs-111122223333]
+aws_cloudtrail.main: Refreshing state... [id=arn:aws:cloudtrail:us-east-1:111122223333:trail/csl-trail]
+aws_config_delivery_channel.main: Refreshing state... [id=csl-delivery]
+aws_config_configuration_recorder_status.main: Refreshing state... [id=csl-recorder]
+aws_config_config_rule.s3_versioning: Refreshing state... [id=s3-bucket-versioning-enabled]
+aws_config_config_rule.s3_public_read: Refreshing state... [id=s3-bucket-public-read-prohibited]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # aws_guardduty_detector.main will be created
+  + resource "aws_guardduty_detector" "main" {
+      + account_id                   = (known after apply)
+      + arn                          = (known after apply)
+      + enable                       = true
+      + finding_publishing_frequency = "FIFTEEN_MINUTES"
+      + id                           = (known after apply)
+      + tags_all                     = {
+          + "Project" = "cloud-security-labs"
+          + "Track"   = "04-detection-aws"
+        }
+
+      + datasources (known after apply)
+    }
+
+Plan: 1 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + guardduty_detector_id = (known after apply)
+
+─────────────────────────────────────────────────────────────────────────────
+
+Saved the plan to: tfplan
+
+To perform exactly these actions, run the following command to apply:
+    terraform apply "tfplan"
