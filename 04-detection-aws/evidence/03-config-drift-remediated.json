@@ -1,0 +1,17 @@
+[
+    {
+        "Bucket": "csl-detection-logs-111122223333",
+        "Status": "COMPLIANT",
+        "Checked": "2026-12-03T00:04:14.516000+00:00"
+    },
+    {
+        "Bucket": "csl-drift-test-111122223333",
+        "Status": "COMPLIANT",
+        "Checked": "2026-12-03T00:04:09.182000+00:00"
+    },
+    {
+        "Bucket": "acme-health-intake-uploads-f3ffbf7d",
+        "Status": "NON_COMPLIANT",
+        "Checked": "2026-12-03T00:04:15.858000+00:00"
+    }
+]
