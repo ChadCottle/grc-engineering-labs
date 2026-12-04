@@ -29,7 +29,7 @@ Three independent detection layers, each triggered on purpose and captured as ev
 | `evidence/05-alarm-root-path-test.json` | Root-usage alert path tested (alarm state set by hand, no root sign-in) |
 | `evidence/06-guardduty-findings.json` | GuardDuty sample findings |
 
-Account IDs are replaced with 111122223333 and the alert email with redacted@example.com.
+Account IDs are replaced with 111122223333 and the alert email with redacted@example.com  
 
 ## Reproduce
     terraform init
