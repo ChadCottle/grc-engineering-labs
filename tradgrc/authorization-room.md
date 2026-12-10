@@ -4,6 +4,8 @@
 
 In this scenario, you are the vendor, specifically **Vantage Point Systems**.  
 You built a product called **Summit**, a grants package. You are selling to the Federal Govenment.  
-These Federal Agencies can only use it once the agency's authorizer has signed an ATO.  
+These Federal Agencies can only use it once the agency's authorizer (Sam Reyes) has signed an ATO.  
+
+It's Day 0...the agency signs on and the clock starts. 
 
 
